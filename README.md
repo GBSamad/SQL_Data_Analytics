@@ -64,7 +64,7 @@ LIMIT 10;
 
 - 📈 **Diverse career paths:** The results included job titles ranging from **Data Analyst** to **Director of Analytics**, highlighting the wide variety of career progression opportunities within data analytics.
 
-![Top Paying Jobs](/assests/Highest-Paying%20Data%20Analyst%20Roles.png)
+![Top Paying Jobs](/assests/Highest-Paying%20Data%20Analyst%20Roles.png) 
 *Bar graph visualizing the salary for the top 10 salaries for data analysts*
 
 ## 2. Exploring the Skills Required for High-Paying Remote Data Analyst Roles
@@ -111,7 +111,7 @@ From analyzing the skills required for the **10 highest-paying remote Data Analy
 
 - 🛠️ Other tools such as **R**, **Snowflake**, **Pandas**, and **Excel** also appeared multiple times, indicating that employers often look for candidates with a diverse technical toolkit.
 
-![Top Paying Job Skills](/assests/Top%20Skills%20Required%20for%20High-Paying%20Data%20Analyst%20Jobs.png)
+![Top Paying Job Skills](/assests/Top%20Skills%20Required%20for%20High-Paying%20Data%20Analyst%20Jobs.png) 
 *Bar graph visualizing the count of skills for the top 10 paying jobs for data analysts*
 
 ### What I Learned
